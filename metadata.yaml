@@ -5,3 +5,4 @@ version: 1.3.8
 author: 夕小柠
 description: 门禁插件 · 门禁系统 + 双模型验证 + 表情包缓存 + 错误静默模式 + 日志监控AI讲解 + 表情包共享(联动quote_tag)
 repo: ""
+contact: 插件群 720440381
